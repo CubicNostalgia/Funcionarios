@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+
+}
+
+ body{
+    background-color: aliceblue;
+    justify-content: space-around;
+    margin: 0;
+    padding: 0;
+    
+ }
+
+ main{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    height: 90vh;      
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 200px;
+    text-align: center;
+    background-color: thistle ;
+ }
+
+
+img{
+    display: flex;
+    height: 20vh;
+    width: 20vh;
+    border-radius: 50%;
+    background-color: antiquewhite;
+}
+
+ h1{
+    font-size: 80px;
+    margin-top: 0;
+    text-align: start;
+    background-color: rgb(66, 136, 136);
+    height: 10vh;
+    color: white;
+    
+    
+ }
+ 
+ .galeria{
+    display: inline-block;
+    justify-content: space-between;
+    border: 10px black;
+    padding: 32px;
+    box-shadow: 5px 5px 10px black;
+
+ }
+a{
+    text-decoration: none;
+
+}
+.galeria:hover {
+    padding: 46px;
+    transition: 1s;
+
+}
+header{
+    background: url(/img/—Pngtree—alphabet\ rh\ image\ physical\ fitness_5533579.png);  
+    position: absolute;
+    top: 15px;
+    right: 0px;
+    height: 10px; 
+    padding: 0;
+    margin: 8px;
+}
